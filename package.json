@@ -1,0 +1,12 @@
+{
+  "name": "tandem-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marketing site for Tandem, an AI agent that does tasks on Windows and macOS.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "check": "node scripts/check.mjs",
+    "set-url": "node scripts/set-site-url.mjs"
+  }
+}

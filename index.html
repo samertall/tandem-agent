@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tandem | The AI agent that does your tasks on Windows and Mac</title>
+<meta name="description" content="Tandem is an AI agent that uses your apps the way you do. It sorts files, fills in spreadsheets, books meetings and sends messages on Windows and macOS. You approve what matters and can undo the rest.">
+<link rel="canonical" href="__SITE_URL__/">
+<meta name="theme-color" content="#EDF0F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A121A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tandem">
+<meta property="og:title" content="Tandem: tell it once, your computer does the rest">
+<meta property="og:description" content="An AI agent that does tasks in your apps on Windows and Mac. You watch every step, approve what matters and can undo the rest.">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tandem: tell it once, your computer does the rest. For Windows and macOS.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tandem: tell it once, your computer does the rest">
+<meta name="twitter:description" content="An AI agent that does tasks in your apps on Windows and Mac.">
+<meta name="twitter:image" content="__SITE_URL__/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..650&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<script src="/assets/js/theme.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Tandem",
+      "description": "An AI agent that carries out tasks in desktop apps on Windows and macOS, with approval gates and an undo log.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Windows 10, Windows 11, macOS 13 or later",
+      "url": "__SITE_URL__/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Does Tandem take over my computer?", "acceptedAnswer": {"@type": "Answer", "text": "It works in your own session, in the apps you already use, and you see every step as it happens. Move the pointer or press Esc twice and it stops."}},
+        {"@type": "Question", "name": "Which apps does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "Anything with a window. Tandem tries the app's own scripting first, then the interface labels the operating system exposes, and only then the pixels on screen."}},
+        {"@type": "Question", "name": "What leaves my computer?", "acceptedAnswer": {"@type": "Answer", "text": "In early access, planning runs in the cloud. Your instruction and the interface text for the current step are sent to the model. File contents stay on your machine unless a step needs to read them, and you can see which steps do."}},
+        {"@type": "Question", "name": "What if it gets something wrong?", "acceptedAnswer": {"@type": "Answer", "text": "Every move, rename and edit goes into an undo log. Actions that cannot be undone, such as sending a message or paying, wait for your approval first."}},
+        {"@type": "Question", "name": "Is it different on Windows and on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "The tasks are the same. On a Mac you grant Accessibility and Screen Recording access once in System Settings. On Windows most apps work out of the box, and apps running as administrator need Tandem to run as administrator too."}},
+        {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Planning needs a connection in early access."}},
+        {"@type": "Question", "name": "Can my IT team manage it?", "acceptedAnswer": {"@type": "Answer", "text": "The Team plan adds shared allowed-folder policies and an exportable audit log, so IT can decide what Tandem may touch on every machine."}},
+        {"@type": "Question", "name": "Can I cancel any time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paid plans are monthly or yearly and cancel from your account. Starter needs no card."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h9m-3.5-3.5L12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-contrast" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 010 14z" fill="currentColor"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 20 20"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 3l8 3v5c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 010 12" transform="translate(0 -3)" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="9" y="9" width="6" height="6" rx="1" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="hdr">
+      <a class="brand" href="/" aria-label="Tandem home">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+          <rect width="28" height="28" rx="8" fill="var(--ink)"/>
+          <path d="M7 6v13l3.3-2.9 2.2 4.8 2.2-1-2.2-4.7 4.4-.2z" fill="var(--bg)"/>
+          <path d="M12.5 9.5v10.2l2.7-2.3 1.7 3.8 1.7-.8-1.7-3.7 3.4-.2z" fill="var(--accent)" stroke="var(--ink)" stroke-width="1.2" stroke-linejoin="round"/>
+        </svg>
+        Tandem
+      </a>
+      <nav class="primary" aria-label="Main">
+        <a href="#demo">Demo</a>
+        <a href="#handoff">Features</a>
+        <a href="#reach">How it works</a>
+        <a href="#control">Security</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="hdr-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark theme"><svg width="20" height="20" aria-hidden="true"><use href="#i-contrast"/></svg></button>
+        <a class="btn primary small" href="#get">Get early access</a>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Menu"><svg width="20" height="20" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Main mobile" hidden>
+      <a href="#demo">Demo</a>
+      <a href="#handoff">Features</a>
+      <a href="#reach">How it works</a>
+      <a href="#control">Security</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#get">Get early access</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="wrap hero" aria-labelledby="h1">
+  <div class="left">
+    <p class="label">AI agent for Windows and macOS</p>
+    <h1 id="h1">Tell it once.<br><mark>Your computer</mark> does the rest.</h1>
+  </div>
+  <div class="side">
+    <p class="lede">Tandem uses your apps the way you do. It opens folders, fills in spreadsheets, books rooms and sends messages. You watch every step and can take the mouse back at any moment.</p>
+    <div class="cta">
+      <a class="btn primary" href="#get">Get early access</a>
+      <a class="btn" href="#demo">Watch it work</a>
+    </div>
+    <ul class="pills">
+      <li><svg width="14" height="14" aria-hidden="true"><use href="#i-check"/></svg>Works only in folders you allow</li>
+      <li><svg width="14" height="14" aria-hidden="true"><use href="#i-check"/></svg>Asks before it sends or pays</li>
+      <li><svg width="14" height="14" aria-hidden="true"><use href="#i-check"/></svg>Undo log for every change</li>
+    </ul>
+    <p class="fine">For Windows 10 and 11, and macOS 13 or later.</p>
+  </div>
+</section>
+
+<section class="wrap" id="demo" aria-label="Live demo">
+  <div class="stage">
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Operating system">
+        <button type="button" data-os="mac" aria-pressed="true">macOS</button>
+        <button type="button" data-os="win" aria-pressed="false">Windows</button>
+      </div>
+      <span class="note">Simulated desktop, scripted for this page</span>
+    </div>
+
+    <div class="desk" id="desk" data-os="mac" aria-hidden="true">
+      <div class="menubar"><span class="mb-logo"></span><b id="appName">Files</b><span>File</span><span>Edit</span><span>View</span><span>Window</span><span class="sp"></span><span>Mon 2:41 PM</span></div>
+      <div class="win">
+        <div class="titlebar">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="title" id="winTitle">Downloads</span>
+          <span class="wc"><i>–</i><i>▢</i><i>×</i></span>
+        </div>
+        <div class="appbody" id="appBody"></div>
+      </div>
+      <div class="dock"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="taskbar"><span class="start"><b></b><b></b><b></b><b></b></span><i></i><i></i><i></i><i></i><i></i><span class="clk">2:41 PM<br>12/14/2026</span></div>
+      <div class="cursor" id="cursor">
+        <svg width="22" height="24" viewBox="0 0 18 20"><path d="M2 1.5v14.2l3.6-3.2 2.3 5.2 2.4-1.1-2.3-5.1 4.8-.2z" fill="var(--accent)" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        <span>Tandem</span>
+      </div>
+    </div>
+
+    <aside class="panel" aria-label="Demo controls">
+      <span class="label">Give it a task</span>
+      <div class="tasks">
+        <button class="task" type="button" data-task="files" aria-pressed="true"><small>Files</small><span>“Sort my Downloads folder by type.”</span></button>
+        <button class="task" type="button" data-task="mail" aria-pressed="false"><small>Mail and spreadsheet</small><span>“Put this week’s invoices into Invoices.xlsx and total them.”</span></button>
+        <button class="task" type="button" data-task="cal" aria-pressed="false"><small>Calendar and chat</small><span>“Book a room at 3 for Rana, Amir and me, then tell #design.”</span></button>
+        <button class="task" type="button" data-task="settings" aria-pressed="false"><small>System settings</small><span>“Turn Bluetooth off and set the volume to 40%.”</span></button>
+      </div>
+      <div class="runrow">
+        <span class="chip" id="status" role="status">Ready</span>
+        <div class="prog" aria-hidden="true"><span id="prog"></span></div>
+      </div>
+      <div class="btns">
+        <button class="sm" id="pause" type="button" disabled>Pause</button>
+        <button class="sm" id="speed" type="button" aria-label="Playback speed">1×</button>
+        <button class="sm" id="stop" type="button" disabled>Take over</button>
+        <button class="sm" id="undo" type="button" hidden>Undo</button>
+        <button class="sm pri" id="replay" type="button">Replay</button>
+      </div>
+      <ol id="log" aria-live="polite" aria-label="Activity log"></ol>
+      <div id="approval"></div>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="handoff" aria-labelledby="h-handoff">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-handoff">What you can hand off</h2>
+      <p>Anything you would do with a mouse and keyboard in a few minutes, and would rather not. Tandem plans the steps, shows them, and does them in your own apps.</p>
+    </div>
+    <div class="handoff">
+      <div class="item"><h3>Files and folders</h3><p>Rename, sort, archive and find, across thousands of files.</p><div class="q">Rename the 140 scans in Taxes 2026 by date and vendor.</div></div>
+      <div class="item"><h3>Spreadsheets and documents</h3><p>Read numbers out of PDFs and type them in where they belong.</p><div class="q">Pull totals from these invoices into Invoices.xlsx.</div></div>
+      <div class="item"><h3>Mail and calendar</h3><p>Check everyone’s availability, hold the room, send the invite.</p><div class="q">Find 30 minutes with Rana and Amir before Friday.</div></div>
+      <div class="item"><h3>Settings</h3><p>The toggles buried four menus deep.</p><div class="q">Use the HDMI display and set the volume to 40%.</div></div>
+      <div class="item"><h3>Apps with no automation</h3><p>If you can click it, Tandem can click it, even in software from 2009.</p><div class="q">Export last month’s report from the accounting app as CSV.</div></div>
+      <div class="item"><h3>Repeating jobs</h3><p>Describe a routine once and it runs on schedule while you are away.</p><div class="q">Every Monday at 8:00, archive last week’s downloads.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="who" aria-labelledby="h-who">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-who">Built for people who live in their apps</h2>
+      <p>Pick the closest match. These are the kinds of jobs people hand to Tandem first.</p>
+    </div>
+    <div data-tabs>
+      <div class="tabs" role="tablist" aria-label="Who Tandem is for">
+        <button class="tab" role="tab" id="tab-fin" aria-controls="pnl-fin" aria-selected="true">Finance and ops</button>
+        <button class="tab" role="tab" id="tab-cre" aria-controls="pnl-cre" aria-selected="false" tabindex="-1">Designers and creators</button>
+        <button class="tab" role="tab" id="tab-fnd" aria-controls="pnl-fnd" aria-selected="false" tabindex="-1">Founders and assistants</button>
+        <button class="tab" role="tab" id="tab-it" aria-controls="pnl-it" aria-selected="false" tabindex="-1">IT and support</button>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pnl-fin" aria-labelledby="tab-fin">
+        <div><h3>Month-end without the copy and paste</h3><p>Receipts, invoices and exports pile up in different apps. Tandem moves the numbers between them and checks its own totals.</p><div class="apps"><span>Spreadsheets</span><span>PDF readers</span><span>Accounting software</span><span>Mail</span></div></div>
+        <ul class="tasklist">
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Match invoices to purchase orders and flag the ones that differ.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Export the month-end report from the accounting app as CSV.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>File every receipt by vendor and date.</span></li>
+        </ul>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pnl-cre" aria-labelledby="tab-cre" hidden>
+        <div><h3>Deliverables out the door, named right</h3><p>Export, rename and hand over without hunting through folders. Tandem follows the naming rule your client gave you.</p><div class="apps"><span>Design tools</span><span>File manager</span><span>Chat</span><span>Cloud storage</span></div></div>
+        <ul class="tasklist">
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Export every artboard at 1x and 2x into dated folders.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Rename deliverables to the client’s naming rule.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Collect feedback emails into one checklist.</span></li>
+        </ul>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pnl-fnd" aria-labelledby="tab-fnd" hidden>
+        <div><h3>Fewer clicks between you and the next meeting</h3><p>Scheduling, expenses and updates eat the day. Tandem does the clicking and waits for your yes before it speaks for you.</p><div class="apps"><span>Calendar</span><span>Mail</span><span>Chat</span><span>Spreadsheets</span></div></div>
+        <ul class="tasklist">
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Schedule investor calls across three time zones.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Turn the week’s receipts into an expense sheet.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Post the Monday update to the team channel after you approve it.</span></li>
+        </ul>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pnl-it" aria-labelledby="tab-it" hidden>
+        <div><h3>The routine fixes, done the same way every time</h3><p>Settings, installs and clean-ups follow a checklist. Tandem follows it too, and logs what it changed.</p><div class="apps"><span>System settings</span><span>Installers</span><span>File manager</span><span>Terminal</span></div></div>
+        <ul class="tasklist">
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Walk a colleague’s laptop through a new Wi-Fi network and printer.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Install the approved apps from the company list.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Collect system details into one text file for the ticket.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="plan" aria-labelledby="h-plan">
+  <div class="wrap planbox">
+    <div class="planform-wrap">
+      <h2 id="h-plan">See the plan before anything moves</h2>
+      <form class="planform" id="planForm" novalidate>
+        <p class="fine">Type any task. Tandem shows the steps it would take and marks the ones that wait for your approval.</p>
+        <div class="row">
+          <label class="sr" for="planInput">Describe a task</label>
+          <input type="text" id="planInput" name="task" maxlength="200" autocomplete="off" placeholder="Rename the scans in Taxes 2026 and email them to Dana" value="Rename the scans in Taxes 2026 and email them to Dana">
+          <button class="btn primary" type="submit">Show the plan</button>
+        </div>
+        <div class="examples" aria-label="Examples">
+          <button class="ex" type="button">Delete the old installers in Downloads</button>
+          <button class="ex" type="button">Book a room for Friday at 10 and invite the team</button>
+          <button class="ex" type="button">Order more printer paper</button>
+          <button class="ex" type="button">Turn on dark mode</button>
+        </div>
+      </form>
+    </div>
+    <div class="planout" id="planOut" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec" id="reach" aria-labelledby="h-reach">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-reach">Three ways into an app, tried in this order</h2>
+      <p>Clicking pixels is slow and fragile, so Tandem prefers anything the app and the operating system offer directly. The demo above switches desks because the machinery underneath does.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="reach">
+        <thead><tr><th scope="col">Order</th><th scope="col">Windows</th><th scope="col">macOS</th></tr></thead>
+        <tbody>
+          <tr><td>First choice<small>Ask the app directly through its own scripting.</small></td><td><code>PowerShell</code>, <code>COM</code> for Excel and Outlook</td><td><code>AppleScript</code>, <code>Shortcuts</code></td></tr>
+          <tr><td>Second choice<small>Read the interface as labels and buttons, with no screenshots.</small></td><td><code>UI Automation</code></td><td><code>Accessibility (AX) API</code></td></tr>
+          <tr><td>Last resort<small>Look at the screen and move the pointer, for apps that expose nothing.</small></td><td>Screen capture and pointer input</td><td>Screen Recording and pointer input, after you grant access in System Settings</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="gap"></div>
+    <div class="sec-head">
+      <h2>Why not a macro?</h2>
+      <p>Macros and RPA suites do one fixed job well. Tandem is for the long tail of jobs nobody has time to automate.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="reach">
+        <thead><tr><th scope="col"></th><th scope="col">Recorded macros</th><th scope="col">RPA suites</th><th scope="col" class="win-col">Tandem</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Setup</th><td>Record every click</td><td>Weeks of configuration</td><td class="win-col">Say what you want</td></tr>
+          <tr><th scope="row">After an app update</th><td>Usually breaks</td><td>Someone repairs the flow</td><td class="win-col">Reads the screen again and adapts</td></tr>
+          <tr><th scope="row">Risky steps</th><td>Runs them</td><td>Depends on how it was built</td><td class="win-col">Waits for your approval</td></tr>
+          <tr><th scope="row">A new kind of task</th><td>A new recording</td><td>A new workflow</td><td class="win-col">Same agent, any app</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="control" aria-labelledby="h-control">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-control">You hold the mouse</h2>
+      <p>An agent that can click anything needs hard limits. These are the four Tandem ships with.</p>
+    </div>
+    <div class="cards4">
+      <div class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-folder"/></svg><h3>Allowed folders only</h3><p>Tandem opens the folders you list and nothing else.</p></div>
+      <div class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-hand"/></svg><h3>Approval gates</h3><p>Sending, deleting and paying wait for your yes, every time.</p></div>
+      <div class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-undo"/></svg><h3>Undo log</h3><p>Moves, renames and edits are recorded so you can reverse them.</p></div>
+      <div class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-stop"/></svg><h3>Stop in one move</h3><p>Move the pointer or press Esc twice and Tandem stops at once.</p></div>
+    </div>
+    <div class="control">
+      <div class="copy">
+        <h3>Try the limits on the demo</h3>
+        <p>These switches are wired to the demo above. Change one, then press Replay and watch the task stop where your rule says it should.</p>
+        <p>After a task finishes, the Undo button in the demo reverses it, the same way the undo log does on your computer.</p>
+      </div>
+      <div class="perm">
+        <h3>What Tandem may do</h3>
+        <div class="sw"><label for="p-downloads"><b>Open Downloads</b><span>Used by the file sorting task.</span></label><input id="p-downloads" type="checkbox" role="switch" checked></div>
+        <div class="sw"><label for="p-documents"><b>Open Documents</b><span>Used by the invoice task, which saves Invoices.xlsx there.</span></label><input id="p-documents" type="checkbox" role="switch" checked></div>
+        <div class="sw"><label for="p-settings"><b>Change system settings</b><span>Used by the Bluetooth and volume task.</span></label><input id="p-settings" type="checkbox" role="switch" checked></div>
+        <div class="sw"><label for="p-send"><b>Ask before sending messages</b><span>Used by the calendar task when it posts to #design.</span></label><input id="p-send" type="checkbox" role="switch" checked></div>
+        <p class="sum" id="sum"></p>
+        <p class="hint">Turn a rule off and the matching task stops before it starts, or runs without asking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pricing" aria-labelledby="h-pricing">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-pricing">Start free. Pay when it earns it.</h2>
+      <p>Prices are in US dollars. Paid plans cancel from your account at any time.</p>
+    </div>
+    <div class="billing" role="group" aria-label="Billing period">
+      <div class="seg">
+        <button type="button" data-bill="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" data-bill="yearly" aria-pressed="false">Yearly</button>
+      </div>
+      <span class="tag">Save 20% yearly</span>
+    </div>
+    <div class="plans">
+      <article class="plan-card">
+        <h3>Starter</h3>
+        <p class="price">$0<small>free</small></p>
+        <p class="desc">Try Tandem on one task at a time.</p>
+        <ul>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>25 tasks a month</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Two allowed folders</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Approval gates and undo log</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Windows and macOS</li>
+        </ul>
+        <a class="btn" href="#get" data-plan="starter">Join the waitlist</a>
+      </article>
+      <article class="plan-card feat">
+        <h3>Pro <span class="rec">Recommended</span></h3>
+        <p class="price">$<span data-price="pro">20</span><small data-per>per month</small></p>
+        <p class="desc">For people who hand off work every day.</p>
+        <ul>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Unlimited tasks, fair use</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Routines that run on a schedule</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Unlimited allowed folders</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Email support</li>
+        </ul>
+        <a class="btn primary" href="#get" data-plan="pro">Join the waitlist</a>
+      </article>
+      <article class="plan-card">
+        <h3>Team</h3>
+        <p class="price">$<span data-price="team">40</span><small data-per>per month</small></p>
+        <p class="desc">For teams that need shared rules. Price is per user.</p>
+        <ul>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Everything in Pro</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Shared routines</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Allowed-folder policies for every machine</li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Exportable audit log and single sign-on</li>
+        </ul>
+        <a class="btn" href="#get" data-plan="team">Join the waitlist</a>
+      </article>
+    </div>
+    <p class="fine-print">Tandem is in early access. Plans, limits and prices may change before general release.</p>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-faq">Questions people ask first</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Does Tandem take over my computer?</summary><p>It works in your own session, in the apps you already use, and you see every step as it happens. Move the pointer or press Esc twice and it stops.</p></details>
+      <details><summary>Which apps does it work with?</summary><p>Anything with a window. Tandem tries the app’s own scripting first, then the interface labels the operating system exposes, and only then the pixels on screen.</p></details>
+      <details><summary>What leaves my computer?</summary><p>In early access, planning runs in the cloud. Your instruction and the interface text for the current step are sent to the model. File contents stay on your machine unless a step needs to read them, and you can see which steps do.</p></details>
+      <details><summary>What if it gets something wrong?</summary><p>Every move, rename and edit goes into an undo log. Actions that cannot be undone, such as sending a message or paying, wait for your approval first.</p></details>
+      <details><summary>Is it different on Windows and on Mac?</summary><p>The tasks are the same. On a Mac you grant Accessibility and Screen Recording access once in System Settings. On Windows most apps work out of the box, and apps running as administrator need Tandem to run as administrator too.</p></details>
+      <details><summary>Does it work offline?</summary><p>Not yet. Planning needs a connection in early access.</p></details>
+      <details><summary>Can my IT team manage it?</summary><p>The Team plan adds shared allowed-folder policies and an exportable audit log, so IT can decide what Tandem may touch on every machine.</p></details>
+      <details><summary>Can I cancel any time?</summary><p>Yes. Paid plans are monthly or yearly and cancel from your account. Starter needs no card.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="get" aria-labelledby="h-get">
+  <div class="wrap get">
+    <div class="copy">
+      <h2 id="h-get">Get Tandem for your desk.</h2>
+      <p>Early access opens to the waitlist in small groups, Windows and Mac builds together. Tell us which you use and we will email you when your build is ready.</p>
+      <p class="fine">Windows 10 and 11, 64-bit. macOS 13 or later, Apple silicon and Intel.</p>
+    </div>
+    <form class="mailform" id="form" novalidate>
+      <div class="field"><label for="email">Work or personal email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
+      <div class="two">
+        <div class="field"><label for="os">Your computer</label><select id="os" name="os"><option value="mac">macOS</option><option value="win">Windows</option><option value="both">Both</option></select></div>
+        <div class="field"><label for="plan">Plan you want</label><select id="plan" name="plan"><option value="starter">Starter</option><option value="pro" selected>Pro</option><option value="team">Team</option></select></div>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="company">Company</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+      <button class="btn primary" type="submit">Join the waitlist</button>
+      <p class="formnote" id="note" role="status"></p>
+      <p class="legal-line">We use your email only to contact you about early access. Read the <a href="/privacy">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/">Tandem</a>
+        <p>An AI agent that does tasks in your apps on Windows and Mac.</p>
+      </div>
+      <div><h3>Product</h3><ul><li><a href="#demo">Demo</a></li><li><a href="#handoff">Features</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h3>Trust</h3><ul><li><a href="#control">Security</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="#get">Join the waitlist</a></li><li><a href="https://github.com/samertall/tandem-agent/issues">GitHub issues</a></li></ul></div>
+    </div>
+    <div class="copyright"><span>© 2026 Tandem. Early access. Features and prices may change.</span><span>Windows and macOS.</span></div>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/demo.js" defer></script>
+</body>
+</html>
