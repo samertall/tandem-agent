@@ -42,6 +42,9 @@ for (const page of pages) {
     if (!/\ssrc=/.test(m[1]) && !/type="application\/ld\+json"/.test(m[1])) fail(page, 'inline script (blocked by the CSP)');
   }
   if ((html.match(/<h1[\s>]/g) || []).length !== 1) fail(page, 'expected exactly one <h1>');
+  const allIds = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  const dupIds = allIds.filter((id, i) => allIds.indexOf(id) !== i);
+  if (dupIds.length) fail(page, 'duplicate id: ' + [...new Set(dupIds)].join(', '));
   if (!/<title>[^<]{10,}<\/title>/.test(html)) fail(page, 'missing or short <title>');
   if (!/<meta name="description"/.test(html)) fail(page, 'missing meta description');
 

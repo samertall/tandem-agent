@@ -44,15 +44,114 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Does Tandem take over my computer?", "acceptedAnswer": {"@type": "Answer", "text": "It works in your own session, in the apps you already use, and you see every step as it happens. Move the pointer or press Esc twice and it stops."}},
-        {"@type": "Question", "name": "Which apps does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "Anything with a window. Tandem tries the app's own scripting first, then the interface labels the operating system exposes, and only then the pixels on screen."}},
-        {"@type": "Question", "name": "What leaves my computer?", "acceptedAnswer": {"@type": "Answer", "text": "In early access, planning runs in the cloud. Your instruction and the interface text for the current step are sent to the model. File contents stay on your machine unless a step needs to read them, and you can see which steps do."}},
-        {"@type": "Question", "name": "What if it gets something wrong?", "acceptedAnswer": {"@type": "Answer", "text": "Every move, rename and edit goes into an undo log. Actions that cannot be undone, such as sending a message or paying, wait for your approval first."}},
-        {"@type": "Question", "name": "Is it different on Windows and on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "The tasks are the same. On a Mac you grant Accessibility and Screen Recording access once in System Settings. On Windows most apps work out of the box, and apps running as administrator need Tandem to run as administrator too."}},
-        {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Planning needs a connection in early access."}},
-        {"@type": "Question", "name": "Can my IT team manage it?", "acceptedAnswer": {"@type": "Answer", "text": "The Team plan adds shared allowed-folder policies and an exportable audit log, so IT can decide what Tandem may touch on every machine."}},
-        {"@type": "Question", "name": "Can I cancel any time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paid plans are monthly or yearly and cancel from your account. Starter needs no card."}}
+        {
+          "@type": "Question",
+          "name": "Does Tandem take over my computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It works in your own session, in the apps you already use, and you see every step as it happens. Move the pointer or press Esc twice and it stops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which apps does it work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anything with a window. Tandem tries the app’s own scripting first, then the interface labels the operating system exposes, and only then the pixels on screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What leaves my computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In early access, planning runs in the cloud. Your instruction and the interface text for the current step are sent to the model. File contents stay on your machine unless a step needs to read them, and you can see which steps do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if it gets something wrong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every move, rename and edit goes into an undo log. Actions that cannot be undone, such as sending a message or paying, wait for your approval first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it different on Windows and on Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tasks are the same. On a Mac you grant Accessibility and Screen Recording access once in System Settings. On Windows most apps work out of the box, and apps running as administrator need Tandem to run as administrator too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. Planning needs a connection in early access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my IT team manage it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Team plan adds shared allowed-folder policies and an exportable audit log, so IT can decide what Tandem may touch on every machine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the demo real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The demo on this page is a scripted simulation of a desktop, so you can try the controls and the limits. Early access builds are being prepared."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with partners?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We are looking for technology, channel, implementation and research partners, and a small group of design partners who shape the product. Use the partner form on this page or write to contact@samertall.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are you open to investment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are open to conversations with investors and funding programs. Use the investor form or write to contact@samertall.com. This site is not an offer of securities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do my messages go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every form on this site sends to one inbox, contact@samertall.com. We use what you send only to reply to you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cancel any time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Paid plans are monthly or yearly and cancel from your account. Starter needs no card."
+          }
+        }
       ]
+    },
+    {
+      "@type": "Organization",
+      "name": "Tandem",
+      "url": "https://tandem-agent-samertalls-projects.vercel.app/",
+      "email": "contact@samertall.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "contact@samertall.com",
+        "contactType": "customer support"
+      }
     }
   ]
 }
@@ -67,10 +166,21 @@
   <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
   <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 3l8 3v5c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 010 12" transform="translate(0 -3)" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 7.5l8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 15V6.5A2.5 2.5 0 017.5 4H16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 16l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.5L5.6 4h12.8L20 9.5M4 9.5h16M5.5 9.5V20h13V9.5M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5M15.5 14.2c3 0 5.5 1.5 5.5 4.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 10a1.6 1.6 0 001.4 2.3h11.2A1.6 1.6 0 0019 19l-5-10V3M7.5 15h9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2.2 6.3L21 12l-6.8 2.7L12 21l-2.2-6.3L3 12l6.8-2.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-stop" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="9" y="9" width="6" height="6" rx="1" fill="currentColor"/></symbol>
 </svg>
 
 <a class="skip" href="#main">Skip to content</a>
+
+<div class="readbar" id="readbar" aria-hidden="true"><span></span></div>
 
 <header class="site-header">
   <div class="wrap">
@@ -85,13 +195,15 @@
       </a>
       <nav class="primary" aria-label="Main">
         <a href="#demo">Demo</a>
-        <a href="#handoff">Features</a>
-        <a href="#reach">How it works</a>
+        <a href="#library">Solutions</a>
         <a href="#control">Security</a>
         <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
+        <a href="#partners">Partners</a>
+        <a href="#investors">Investors</a>
+        <a href="#contact">Contact</a>
       </nav>
       <div class="hdr-actions">
+        <button class="icon-btn" type="button" data-palette-open aria-label="Search and jump to a section" aria-haspopup="dialog"><svg width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg></button>
         <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch between light and dark theme"><svg width="20" height="20" aria-hidden="true"><use href="#i-contrast"/></svg></button>
         <a class="btn primary small" href="#get">Get early access</a>
         <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Menu"><svg width="20" height="20" aria-hidden="true"><use href="#i-menu"/></svg></button>
@@ -99,11 +211,12 @@
     </div>
     <nav class="mobile-nav" id="mobileNav" aria-label="Main mobile" hidden>
       <a href="#demo">Demo</a>
-      <a href="#handoff">Features</a>
-      <a href="#reach">How it works</a>
+      <a href="#library">Solutions</a>
       <a href="#control">Security</a>
       <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
+      <a href="#partners">Partners</a>
+      <a href="#investors">Investors</a>
+      <a href="#contact">Contact</a>
       <a href="#get">Get early access</a>
     </nav>
   </div>
@@ -114,6 +227,13 @@
   <div class="left">
     <p class="label">AI agent for Windows and macOS</p>
     <h1 id="h1">Tell it once.<br><mark>Your computer</mark> does the rest.</h1>
+    <form class="ask" id="askForm" novalidate>
+      <label class="sr" for="askInput">Describe a task for Tandem</label>
+      <svg class="ask-ico" width="20" height="20" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="askInput" type="text" maxlength="200" autocomplete="off" placeholder="Ask Tandem to rename the scans in Taxes 2026">
+      <button class="btn primary" type="submit">Preview the plan</button>
+    </form>
+    <p class="fine askhint">It shows the steps and runs nothing. Press <kbd data-mod>Ctrl</kbd> <kbd>K</kbd> anywhere to jump around.</p>
   </div>
   <div class="side">
     <p class="lede">Tandem uses your apps the way you do. It opens folders, fills in spreadsheets, books rooms and sends messages. You watch every step and can take the mouse back at any moment.</p>
@@ -128,6 +248,15 @@
     </ul>
     <p class="fine">For Windows 10 and 11, and macOS 13 or later.</p>
   </div>
+</section>
+
+<section class="wrap" aria-label="Tandem at a glance">
+  <dl class="facts">
+    <div><dt>2</dt><dd>platforms, one agent</dd></div>
+    <div><dt>3</dt><dd>ways into any app</dd></div>
+    <div><dt>4</dt><dd>hard safety limits</dd></div>
+    <div><dt>1</dt><dd>undo log for every change</dd></div>
+  </dl>
 </section>
 
 <section class="wrap" id="demo" aria-label="Live demo">
@@ -200,11 +329,65 @@
   </div>
 </section>
 
+<section class="sec" id="stages" aria-labelledby="h-speed">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-speed">Built to read the app, not only look at it</h2>
+      <p>Many computer-use agents capture the screen, send the image to a model, wait, click, and start over. Tandem asks the app or the operating system first and looks at pixels only when nothing else works. Fewer stages per action means fewer places to wait and fewer places to misread.</p>
+    </div>
+    <div class="loop" id="loop">
+      <div class="lrow">
+        <div class="lname"><b>Screenshot loop</b><span>Every single action</span></div>
+        <ol class="stages"><li>Capture the screen</li><li>Send the image</li><li>Model finds the button</li><li>Click</li></ol>
+        <div class="lcount"><b>4</b> stages</div>
+      </div>
+      <div class="lrow us">
+        <div class="lname"><b>Tandem, app exposes labels</b><span>Most apps on both systems</span></div>
+        <ol class="stages"><li>Read the interface as text</li><li>Model picks the element</li><li>Act on it</li></ol>
+        <div class="lcount"><b>3</b> stages</div>
+      </div>
+      <div class="lrow us">
+        <div class="lname"><b>Tandem, app is scriptable</b><span>Excel, Outlook, Finder and more</span></div>
+        <ol class="stages"><li>Ask the app to do it</li></ol>
+        <div class="lcount"><b>1</b> stage</div>
+      </div>
+      <div class="loopbar">
+        <button class="sm pri" id="loopRun" type="button">Run the comparison</button>
+        <span class="fine">This diagram counts stages per action. It is a picture of the design, not a speed benchmark.</span>
+      </div>
+    </div>
+    <div class="cards3">
+      <div class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-hand"/></svg><h3>Steadier</h3><p>Labels do not move when you change the theme, the window size or the language.</p></div>
+      <div class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-folder"/></svg><h3>Lighter on what leaves your machine</h3><p>Reading labels sends interface text for the current step, not full-screen images.</p></div>
+      <div class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-undo"/></svg><h3>Easier to undo</h3><p>An action done through the app is one clean entry in the undo log.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="library" aria-labelledby="h-library">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-library">A task library to start from</h2>
+      <p>Browse the jobs people hand to an agent first. Pick one to see the plan Tandem would show you, including the steps that wait for your approval.</p>
+    </div>
+    <div class="libtools">
+      <div class="search">
+        <svg width="18" height="18" aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="sr" for="libSearch">Search tasks</label>
+        <input id="libSearch" type="search" autocomplete="off" placeholder="Search tasks, apps or areas">
+      </div>
+      <div class="chips" id="libChips" role="group" aria-label="Filter by area"></div>
+    </div>
+    <div class="libgrid" id="libGrid"><noscript><p class="fine">The task library needs JavaScript. The examples under “What you can hand off” show the same kinds of jobs.</p></noscript></div>
+    <p class="fine libcount" id="libCount" role="status"></p>
+  </div>
+</section>
+
 <section class="sec" id="who" aria-labelledby="h-who">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="h-who">Built for people who live in their apps</h2>
-      <p>Pick the closest match. These are the kinds of jobs people hand to Tandem first.</p>
+      <h2 id="h-who">Solutions for the way you work</h2>
+      <p>Pick the closest match. These are the kinds of jobs each group tends to hand over first.</p>
     </div>
     <div data-tabs>
       <div class="tabs" role="tablist" aria-label="Who Tandem is for">
@@ -212,6 +395,8 @@
         <button class="tab" role="tab" id="tab-cre" aria-controls="pnl-cre" aria-selected="false" tabindex="-1">Designers and creators</button>
         <button class="tab" role="tab" id="tab-fnd" aria-controls="pnl-fnd" aria-selected="false" tabindex="-1">Founders and assistants</button>
         <button class="tab" role="tab" id="tab-it" aria-controls="pnl-it" aria-selected="false" tabindex="-1">IT and support</button>
+        <button class="tab" role="tab" id="tab-edu" aria-controls="pnl-edu" aria-selected="false" tabindex="-1">Schools and training</button>
+        <button class="tab" role="tab" id="tab-sal" aria-controls="pnl-sal" aria-selected="false" tabindex="-1">Sales and support</button>
       </div>
       <div class="tabpanel" role="tabpanel" id="pnl-fin" aria-labelledby="tab-fin">
         <div><h3>Month-end without the copy and paste</h3><p>Receipts, invoices and exports pile up in different apps. Tandem moves the numbers between them and checks its own totals.</p><div class="apps"><span>Spreadsheets</span><span>PDF readers</span><span>Accounting software</span><span>Mail</span></div></div>
@@ -245,7 +430,45 @@
           <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Collect system details into one text file for the ticket.</span></li>
         </ul>
       </div>
+
+      <div class="tabpanel" role="tabpanel" id="pnl-edu" aria-labelledby="tab-edu" hidden>
+        <div><h3>Admin that stays out of the classroom</h3><p>Rosters, timetables and resource folders take hours of copying between systems. Tandem does the copying and keeps a record of every change.</p><div class="apps"><span>Spreadsheets</span><span>Learning platforms</span><span>Mail</span><span>Shared drives</span></div></div>
+        <ul class="tasklist">
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Copy this term’s class lists from the roster export into each teacher’s folder.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Rename and file scanned worksheets by year group and subject.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Draft the weekly parent update from the notes sheet and wait for approval.</span></li>
+        </ul>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="pnl-sal" aria-labelledby="tab-sal" hidden>
+        <div><h3>Keep the record straight without retyping it</h3><p>Customer notes live in one app and the tracker in another. Tandem moves details across, and asks before it contacts anyone.</p><div class="apps"><span>CRM</span><span>Mail</span><span>Spreadsheets</span><span>Ticketing</span></div></div>
+        <ul class="tasklist">
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Log yesterday’s calls from the notes file into the CRM.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Export open tickets older than a week into one sheet.</span></li>
+          <li><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg><span>Prepare follow-up emails for each contact and wait for your yes.</span></li>
+        </ul>
+      </div>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="calculator" aria-labelledby="h-calc">
+  <div class="wrap calc">
+    <div class="calc-copy">
+      <h2 id="h-calc">What is an hour of your week worth?</h2>
+      <p>Move the sliders to match your own week. The result is plain arithmetic on your numbers. It is an estimate for planning, not a promise of what Tandem will save.</p>
+      <p class="fine" id="calcFormula">Hours back = tasks a week × minutes each × share handed off ÷ 60, over 48 working weeks.</p>
+    </div>
+    <form class="calcform" id="calc" novalidate>
+      <div class="rng"><label for="c-tasks">Repeat tasks a week <output id="o-tasks" for="c-tasks">15</output></label><input id="c-tasks" type="range" min="1" max="100" value="15"></div>
+      <div class="rng"><label for="c-min">Minutes each <output id="o-min" for="c-min">8</output></label><input id="c-min" type="range" min="1" max="60" value="8"></div>
+      <div class="rng"><label for="c-share">Share you would hand off <output id="o-share" for="c-share">60%</output></label><input id="c-share" type="range" min="10" max="100" step="5" value="60"></div>
+      <div class="rng"><label for="c-rate">What an hour is worth to you <output id="o-rate" for="c-rate">$40</output></label><input id="c-rate" type="range" min="5" max="200" step="5" value="40"></div>
+      <div class="calcout" aria-live="polite">
+        <div><span class="label">Hours back each year</span><b id="r-hours">0</b></div>
+        <div><span class="label">Worth about</span><b id="r-value">$0</b></div>
+        <p class="fine" id="r-note"></p>
+      </div>
+    </form>
   </div>
 </section>
 
@@ -335,6 +558,30 @@
         <p class="hint">Turn a rule off and the matching task stops before it starts, or runs without asking.</p>
       </div>
     </div>
+    <div class="limits">
+      <h3>What Tandem cannot do yet</h3>
+      <ul>
+        <li><b>Work offline.</b> Planning needs a connection in early access.</li>
+        <li><b>Pass a CAPTCHA or sign in for you.</b> It stops and hands you the mouse.</li>
+        <li><b>Drive apps running as administrator</b> unless Tandem runs as administrator too.</li>
+        <li><b>Read every custom-drawn interface.</b> Apps that expose no labels fall back to the screen, which is slower and less certain.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="roadmap" aria-labelledby="h-road">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-road">Where Tandem is going</h2>
+      <p>These are plans, not promises. Order and timing can change as early access shows us what matters most.</p>
+    </div>
+    <ol class="road">
+      <li class="now"><span class="stat">Now</span><h3>Early access preparation</h3><p>Windows and macOS builds together, released to the waitlist in small groups. Allowed folders, approval gates and the undo log are in from the first build.</p></li>
+      <li><span class="stat">Next</span><h3>Routines and teams</h3><p>Scheduled routines, shared allowed-folder policies, an exportable audit log and single sign-on for the Team plan.</p></li>
+      <li><span class="stat">Later</span><h3>Partners and local planning</h3><p>A “Works with Tandem” program for apps, an option to plan on the device for sensitive work, and a way for apps to describe themselves to the agent.</p></li>
+      <li><span class="stat">Exploring</span><h3>Approve from your phone</h3><p>A companion that lets you say yes or no to a waiting step from anywhere.</p></li>
+    </ol>
   </div>
 </section>
 
@@ -393,6 +640,106 @@
   </div>
 </section>
 
+<section class="sec" id="partners" aria-labelledby="h-partners">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-partners">Build Tandem with us</h2>
+      <p>We are looking for partners who want agents that act safely inside real software. Tell us which kind you are and what you have in mind.</p>
+    </div>
+    <div class="joinbox">
+      <div class="join-main">
+        <div class="ptypes">
+          <article class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-plug"/></svg><h3>Technology partners</h3><p>Software makers who want their app to work well with an agent. We test against your app and list it as “Works with Tandem”.</p></article>
+          <article class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-store"/></svg><h3>Channel and resellers</h3><p>Resellers and managed service providers who want to offer Tandem to their customers.</p></article>
+          <article class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-team"/></svg><h3>Implementation partners</h3><p>Consultancies and IT teams who roll out allowed-folder policies and routines for a company.</p></article>
+          <article class="card"><svg width="26" height="26" aria-hidden="true"><use href="#i-flask"/></svg><h3>Research and education</h3><p>Labs, universities and schools studying safe computer-use agents or teaching with them.</p></article>
+          <article class="card wide"><svg width="26" height="26" aria-hidden="true"><use href="#i-spark"/></svg><h3>Design partners</h3><p>A small group of teams who use early builds on real work and tell us what to fix first.</p></article>
+        </div>
+        <div class="benefits">
+          <h3>What partners get</h3>
+          <ul>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Early builds before the waitlist opens</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>A direct line to the people building it</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Integration testing against your app or workflow</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg>Joint announcements when something ships</li>
+          </ul>
+        </div>
+      </div>
+      <form class="mailform" id="partnerForm" data-contact data-kind="partner" novalidate>
+        <h3>Apply to partner</h3>
+        <div class="two">
+          <div class="field"><label for="pt-name">Your name</label><input id="pt-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="pt-email">Work email</label><input id="pt-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="pt-org">Company or organisation</label><input id="pt-org" name="org" type="text" autocomplete="organization" required></div>
+          <div class="field"><label for="pt-web">Website <span class="opt">optional</span></label><input id="pt-web" name="website" type="url" autocomplete="url" placeholder="https://"></div>
+        </div>
+        <div class="field"><label for="pt-type">Kind of partner</label><select id="pt-type" name="partnerType"><option value="technology">Technology partner</option><option value="channel">Channel or reseller</option><option value="implementation">Implementation partner</option><option value="research">Research or education</option><option value="design">Design partner</option></select></div>
+        <div class="field"><label for="pt-msg">What would you like to do together?</label><textarea id="pt-msg" name="message" rows="4" maxlength="4000" required></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="pt-hp">Leave this empty</label><input id="pt-hp" name="company_site" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn primary" type="submit">Send partner application</button>
+        <p class="formnote" role="status"></p>
+        <p class="legal-line">Goes to contact@samertall.com. We use it only to reply. See the <a href="/privacy">privacy policy</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="investors" aria-labelledby="h-investors">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-investors">Open to investors and funding partners</h2>
+      <p>We are talking with angels, funds, strategic investors and grant programs who back software people can trust with their computers.</p>
+    </div>
+    <div class="joinbox">
+      <div class="join-main">
+        <div class="invgrid">
+          <article class="panel-card">
+            <h3><svg width="22" height="22" aria-hidden="true"><use href="#i-trend"/></svg>Why this, why now</h3>
+            <ul>
+              <li>Work still happens in desktop apps, and much of it has no API. Automation stops at the edge of the window.</li>
+              <li>An agent that can click anything needs limits people accept. Approval gates, allowed folders and an undo log are part of the product from day one.</li>
+              <li>One agent on Windows and macOS means one set of rules for every machine in a team.</li>
+            </ul>
+          </article>
+          <article class="panel-card">
+            <h3><svg width="22" height="22" aria-hidden="true"><use href="#i-spark"/></svg>Where funding would go</h3>
+            <ul>
+              <li><b>Reliability.</b> A dependable agent across more apps, themes and app updates.</li>
+              <li><b>Safety.</b> Independent security review, audit tooling and policy controls for teams.</li>
+              <li><b>First customers.</b> Design partners, onboarding and a partner program.</li>
+              <li><b>Team.</b> Engineering and security hires.</li>
+            </ul>
+          </article>
+          <article class="panel-card honest">
+            <h3><svg width="22" height="22" aria-hidden="true"><use href="#i-hand"/></svg>Where we are</h3>
+            <p>Pre-launch. The interactive demo on this page is a scripted simulation, and early access builds are being prepared. When we speak we will share what is built, what is planned and how we measure progress.</p>
+            <p class="who">Led by Samer Tallauze, Amman, Jordan. <a href="https://samertall.com" rel="noopener">samertall.com</a></p>
+          </article>
+        </div>
+      </div>
+      <form class="mailform" id="investorForm" data-contact data-kind="investor" novalidate>
+        <h3>Start a conversation</h3>
+        <div class="two">
+          <div class="field"><label for="iv-name">Your name</label><input id="iv-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="iv-email">Email</label><input id="iv-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="field"><label for="iv-org">Firm, fund or programme <span class="opt">optional</span></label><input id="iv-org" name="org" type="text" autocomplete="organization"></div>
+        <div class="two">
+          <div class="field"><label for="iv-type">You are</label><select id="iv-type" name="investorType"><option value="angel">Angel investor</option><option value="vc">Venture fund</option><option value="strategic">Strategic or corporate</option><option value="grant">Grant or accelerator</option><option value="other">Something else</option></select></div>
+          <div class="field"><label for="iv-range">Typical cheque <span class="opt">optional</span></label><select id="iv-range" name="range"><option value="">Prefer not to say</option><option value="under-50k">Under $50k</option><option value="50k-250k">$50k to $250k</option><option value="250k-1m">$250k to $1M</option><option value="over-1m">Over $1M</option></select></div>
+        </div>
+        <div class="field"><label for="iv-msg">What would you like to know?</label><textarea id="iv-msg" name="message" rows="4" maxlength="4000" required></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="iv-hp">Leave this empty</label><input id="iv-hp" name="company_site" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn primary" type="submit">Send enquiry</button>
+        <p class="formnote" role="status"></p>
+        <p class="legal-line">Goes to contact@samertall.com. This page is not an offer to sell, or a solicitation to buy, securities. Any investment discussion happens directly, with proper documents and under applicable law.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="faq" aria-labelledby="h-faq">
   <div class="wrap">
     <div class="sec-head">
@@ -406,6 +753,10 @@
       <details><summary>Is it different on Windows and on Mac?</summary><p>The tasks are the same. On a Mac you grant Accessibility and Screen Recording access once in System Settings. On Windows most apps work out of the box, and apps running as administrator need Tandem to run as administrator too.</p></details>
       <details><summary>Does it work offline?</summary><p>Not yet. Planning needs a connection in early access.</p></details>
       <details><summary>Can my IT team manage it?</summary><p>The Team plan adds shared allowed-folder policies and an exportable audit log, so IT can decide what Tandem may touch on every machine.</p></details>
+      <details><summary>Is the demo real?</summary><p>The demo on this page is a scripted simulation of a desktop, so you can try the controls and the limits. Early access builds are being prepared.</p></details>
+      <details><summary>Do you work with partners?</summary><p>Yes. We are looking for technology, channel, implementation and research partners, and a small group of design partners who shape the product. Use the partner form on this page or write to contact@samertall.com.</p></details>
+      <details><summary>Are you open to investment?</summary><p>We are open to conversations with investors and funding programs. Use the investor form or write to contact@samertall.com. This site is not an offer of securities.</p></details>
+      <details><summary>Where do my messages go?</summary><p>Every form on this site sends to one inbox, contact@samertall.com. We use what you send only to reply to you.</p></details>
       <details><summary>Can I cancel any time?</summary><p>Yes. Paid plans are monthly or yearly and cancel from your account. Starter needs no card.</p></details>
     </div>
   </div>
@@ -422,12 +773,44 @@
       <div class="field"><label for="email">Work or personal email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
       <div class="two">
         <div class="field"><label for="os">Your computer</label><select id="os" name="os"><option value="mac">macOS</option><option value="win">Windows</option><option value="both">Both</option></select></div>
-        <div class="field"><label for="plan">Plan you want</label><select id="plan" name="plan"><option value="starter">Starter</option><option value="pro" selected>Pro</option><option value="team">Team</option></select></div>
+        <div class="field"><label for="signupPlan">Plan you want</label><select id="signupPlan" name="plan"><option value="starter">Starter</option><option value="pro" selected>Pro</option><option value="team">Team</option></select></div>
       </div>
       <div class="hp" aria-hidden="true"><label for="company">Company</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
       <button class="btn primary" type="submit">Join the waitlist</button>
       <p class="formnote" id="note" role="status"></p>
       <p class="legal-line">We use your email only to contact you about early access. Read the <a href="/privacy">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="h-contact">
+  <div class="wrap get">
+    <div class="copy">
+      <h2 id="h-contact">Talk to us.</h2>
+      <p>Questions, press, support, partnerships or investment all land in one inbox. Write from your own mail app or use the form.</p>
+      <div class="mailcard">
+        <svg width="26" height="26" aria-hidden="true"><use href="#i-mail"/></svg>
+        <div><span class="label">Email</span><a class="addr" id="mailAddr" href="mailto:contact@samertall.com">contact@samertall.com</a></div>
+        <button class="sm" type="button" id="copyMail" aria-label="Copy the email address">Copy</button>
+      </div>
+      <ul class="topics">
+        <li><a href="#partners">Partner with us</a></li>
+        <li><a href="#investors">Invest or fund</a></li>
+        <li><a href="mailto:contact@samertall.com?subject=Press%20enquiry">Press</a></li>
+        <li><a href="mailto:contact@samertall.com?subject=Tandem%20support">Support</a></li>
+      </ul>
+    </div>
+    <form class="mailform" id="contactForm" data-contact data-kind="contact" novalidate>
+      <div class="two">
+        <div class="field"><label for="ct-name">Your name</label><input id="ct-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="ct-email">Email</label><input id="ct-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="field"><label for="ct-kind">Topic</label><select id="ct-kind" name="kind"><option value="contact">General question</option><option value="support">Support</option><option value="press">Press</option></select></div>
+      <div class="field"><label for="ct-msg">Message</label><textarea id="ct-msg" name="message" rows="5" maxlength="4000" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="ct-hp">Leave this empty</label><input id="ct-hp" name="company_site" type="text" tabindex="-1" autocomplete="off"></div>
+      <button class="btn primary" type="submit">Send message</button>
+      <p class="formnote" role="status"></p>
+      <p class="legal-line">Goes to contact@samertall.com. We use it only to reply. See the <a href="/privacy">privacy policy</a>.</p>
     </form>
   </div>
 </section>
@@ -440,15 +823,24 @@
         <a class="brand" href="/">Tandem</a>
         <p>An AI agent that does tasks in your apps on Windows and Mac.</p>
       </div>
-      <div><h3>Product</h3><ul><li><a href="#demo">Demo</a></li><li><a href="#handoff">Features</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-      <div><h3>Trust</h3><ul><li><a href="#control">Security</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul></div>
-      <div><h3>Contact</h3><ul><li><a href="#get">Join the waitlist</a></li><li><a href="https://github.com/samertall/tandem-agent/issues">GitHub issues</a></li></ul></div>
+      <div><h3>Product</h3><ul><li><a href="#demo">Demo</a></li><li><a href="#library">Task library</a></li><li><a href="#reach">How it works</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h3>Company</h3><ul><li><a href="#partners">Partners</a></li><li><a href="#investors">Investors</a></li><li><a href="#contact">Contact</a></li><li><a href="https://github.com/samertall/tandem-agent">GitHub</a></li></ul></div>
+      <div><h3>Trust</h3><ul><li><a href="#control">Security</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="mailto:contact@samertall.com">contact@samertall.com</a></li></ul></div>
     </div>
     <div class="copyright"><span>© 2026 Tandem. Early access. Features and prices may change.</span><span>Windows and macOS.</span></div>
   </div>
 </footer>
 
+<dialog class="palette" id="palette" aria-label="Search and jump">
+  <div class="pal-box">
+    <div class="pal-top"><svg width="18" height="18" aria-hidden="true"><use href="#i-search"/></svg><label class="sr" for="palInput">Search sections and actions</label><input id="palInput" type="text" autocomplete="off" placeholder="Jump to a section or run an action" role="combobox" aria-expanded="true" aria-controls="palList" aria-autocomplete="list"><kbd>Esc</kbd></div>
+    <ul id="palList" role="listbox" aria-label="Results"></ul>
+    <p class="pal-foot fine">Arrow keys to move, Enter to choose.</p>
+  </div>
+</dialog>
+
 <script src="/assets/js/site.js" defer></script>
 <script src="/assets/js/demo.js" defer></script>
+<script src="/assets/js/extras.js" defer></script>
 </body>
 </html>

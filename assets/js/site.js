@@ -1,4 +1,4 @@
-/* Tandem site behaviour: theme, header, menu, scrollspy, tabs, pricing, plan preview, waitlist form. */
+/* Tandem site behaviour: theme, header, menu, scrollspy, tabs, pricing, plan preview, waitlist form. More features live in extras.js. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -82,7 +82,7 @@
       $$('[data-per]').forEach((el) => { el.textContent = yearly ? 'per month, billed yearly' : 'per month'; });
     })
   );
-  const planSel = $('#plan'), osSel = $('#os');
+  const planSel = $('#signupPlan'), osSel = $('#os');
   $$('[data-plan]').forEach((a) => a.addEventListener('click', () => { if (planSel) planSel.value = a.dataset.plan; }));
   if (osSel) osSel.value = root.dataset.os;
   document.addEventListener('oschange', (e) => { if (osSel && osSel.value !== 'both') osSel.value = e.detail; });
@@ -140,6 +140,14 @@
     pf.addEventListener('submit', (e) => { e.preventDefault(); const v = pi.value.trim(); if (v) renderPlan(v.slice(0, 200)); else pi.focus(); });
     $$('.ex', pf).forEach((b) => b.addEventListener('click', () => { pi.value = b.textContent; renderPlan(b.textContent); }));
     renderPlan(pi.value.trim());
+    /* other parts of the page (hero ask bar, task library, palette) send a task here */
+    document.addEventListener('tandem:plan', (e) => {
+      const v = String(e.detail || '').trim().slice(0, 200);
+      if (!v) return;
+      pi.value = v; renderPlan(v);
+      const sec = document.getElementById('plan');
+      if (sec) sec.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    });
   }
 
   /* waitlist form */

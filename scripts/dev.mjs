@@ -31,15 +31,16 @@ const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://localhost');
   const p = decodeURIComponent(url.pathname);
 
-  if (p === '/api/waitlist') {
+  if (p === '/api/waitlist' || p === '/api/contact') {
+    const mod = '../api/' + p.split('/').pop() + '.js';
     const chunks = [];
     for await (const c of req) chunks.push(c);
     const raw = Buffer.concat(chunks).toString('utf8');
     try { req.body = raw ? JSON.parse(raw) : undefined; } catch { req.body = undefined; }
     res.status = (c) => { res.statusCode = c; return res; };
     res.json = (o) => { res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(o)); };
-    delete require.cache[require.resolve('../api/waitlist.js')];
-    return require('../api/waitlist.js')(req, res);
+    delete require.cache[require.resolve(mod)];
+    return require(mod)(req, res);
   }
 
   let rel = p === '/' ? '/index.html' : p;

@@ -39,7 +39,7 @@ The copy describes a product. Check each of these against what you actually ship
 - [ ] Name and trademark search for "Tandem" in your category and markets.
 - [ ] Legal pages in `privacy.html` and `terms.html` are plain-language starting points. Have a lawyer review them and add a real contact email.
 - [ ] The privacy page says no analytics and no cookies. Update it if you add either.
-- [ ] Replace the GitHub issues link in the footer and privacy page if the repository moves.
+- [ ] Add `RESEND_API_KEY` in Vercel (and verify your domain with Resend, then set `CONTACT_FROM`) so every form reaches contact@samertall.com. Until then the forms say nothing was sent.
 - [ ] Waitlist storage: set `WAITLIST_WEBHOOK_URL` and submit a test signup.
 
 ## Files
@@ -60,3 +60,14 @@ vercel.json           headers and clean URLs
 ```
 
 To regenerate the share image, open `design/og.html` at 1200 by 630 and screenshot it to `assets/og.png`.
+
+
+## Forms and email
+
+All forms post to the functions in `api/`. Delivery order (see `api/_mail.js`):
+
+1. `RESEND_API_KEY` set: email via Resend to `CONTACT_TO` (default `contact@samertall.com`). Set `CONTACT_FROM` to an address on a domain you verified with Resend. The default sender `onboarding@resend.dev` only delivers to the Resend account owner's own address.
+2. `CONTACT_WEBHOOK_URL` or `WAITLIST_WEBHOOK_URL` set: the message is POSTed as JSON.
+3. Neither set: nothing is sent, the API answers 202, and the page tells the visitor and offers a mail link.
+
+Endpoints: `POST /api/waitlist` and `POST /api/contact` (kinds: contact, support, press, partner, investor).
